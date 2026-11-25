@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg4_tb_isim_beh.exe" -prj "/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg4_tb_beh.prj" "work.reg4_tb" 

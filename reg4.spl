@@ -1,0 +1,8 @@
+[Inputs]
+clk
+reset
+enable
+=entrada[3:0]=
+[Outputs]
+=saida[3:0]=
+[BiDir]

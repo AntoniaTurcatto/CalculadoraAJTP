@@ -1,0 +1,70 @@
+--------------------------------------------------------------------------------
+Release 14.7 Trace  (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+/home/antoniaturcatto/areaTrabalho/ise/14.7/ISE_DS/ISE/bin/lin64/unwrapped/trce
+-intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml reg4.twx reg4.ncd -o reg4.twr
+reg4.pcf
+
+Design file:              reg4.ncd
+Physical constraint file: reg4.pcf
+Device,package,speed:     xc7a100t,csg324,C,-3 (PRODUCTION 1.10 2013-10-13)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+INFO:Timing:3412 - To improve timing, see the Timing Closure User Guide (UG612).
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Setup/Hold to clock clk
+------------+------------+------------+------------+------------+------------------+--------+
+            |Max Setup to|  Process   |Max Hold to |  Process   |                  | Clock  |
+Source      | clk (edge) |   Corner   | clk (edge) |   Corner   |Internal Clock(s) | Phase  |
+------------+------------+------------+------------+------------+------------------+--------+
+enable      |   -0.357(R)|      FAST  |    3.120(R)|      SLOW  |clk_BUFGP         |   0.000|
+entrada<0>  |   -1.083(R)|      FAST  |    3.187(R)|      SLOW  |clk_BUFGP         |   0.000|
+entrada<1>  |   -1.070(R)|      FAST  |    3.174(R)|      SLOW  |clk_BUFGP         |   0.000|
+entrada<2>  |   -1.065(R)|      FAST  |    3.168(R)|      SLOW  |clk_BUFGP         |   0.000|
+entrada<3>  |   -0.367(R)|      FAST  |    2.490(R)|      SLOW  |clk_BUFGP         |   0.000|
+reset       |   -0.425(R)|      FAST  |    2.381(R)|      SLOW  |clk_BUFGP         |   0.000|
+------------+------------+------------+------------+------------+------------------+--------+
+
+Clock clk to Pad
+------------+-----------------+------------+-----------------+------------+------------------+--------+
+            |Max (slowest) clk|  Process   |Min (fastest) clk|  Process   |                  | Clock  |
+Destination |  (edge) to PAD  |   Corner   |  (edge) to PAD  |   Corner   |Internal Clock(s) | Phase  |
+------------+-----------------+------------+-----------------+------------+------------------+--------+
+saida<0>    |         7.702(R)|      SLOW  |         3.141(R)|      FAST  |clk_BUFGP         |   0.000|
+saida<1>    |         7.699(R)|      SLOW  |         3.136(R)|      FAST  |clk_BUFGP         |   0.000|
+saida<2>    |         7.703(R)|      SLOW  |         3.140(R)|      FAST  |clk_BUFGP         |   0.000|
+saida<3>    |         6.363(R)|      SLOW  |         2.777(R)|      FAST  |clk_BUFGP         |   0.000|
+------------+-----------------+------------+-----------------+------------+------------------+--------+
+
+
+Analysis completed Tue Nov 24 21:39:18 2026 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 752 MB
+
+
+
