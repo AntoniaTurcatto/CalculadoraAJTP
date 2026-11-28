@@ -5,21 +5,21 @@
      behavior or data corruption.  It is strongly advised that
      users do not edit the contents of this file. -->
 <DeviceUsageSummary rev="1">
-<DesignStatistics TimeStamp="Tue Nov 24 21:39:02 2026"><group name="MiscellaneousStatistics">
+<DesignStatistics TimeStamp="Sat Nov 28 13:26:48 2026"><group name="MiscellaneousStatistics">
 <item name="AGG_BONDED_IO" rev="1">
-<attrib name="value" value="11"/></item>
+<attrib name="value" value="19"/></item>
 <item name="AGG_IO" rev="1">
-<attrib name="value" value="11"/></item>
+<attrib name="value" value="19"/></item>
 <item name="NUM_BONDED_IOB" rev="1">
-<attrib name="value" value="11"/></item>
+<attrib name="value" value="19"/></item>
 <item name="NUM_BUFG" rev="1">
 <attrib name="value" value="1"/></item>
 <item name="NUM_ILOGICE2" rev="1">
 <attrib name="value" value="3"/></item>
 <item name="NUM_IOB_FF" rev="1">
-<attrib name="value" value="4"/></item>
+<attrib name="value" value="8"/></item>
 <item name="NUM_OLOGICE2" rev="1">
-<attrib name="value" value="1"/></item>
+<attrib name="value" value="5"/></item>
 </group>
 </DesignStatistics>
 <CmdHistory>

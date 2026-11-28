@@ -1,0 +1,5 @@
+xst -intstyle ise -ifn "/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg8.xst" -ofn "/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg8.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc7a100t-csg324-3 reg8.ngc reg8.ngd  
+map -intstyle ise -p xc7a100t-csg324-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -mt off -ir off -pr off -lc off -power off -o reg8_map.ncd reg8.ngd reg8.pcf 
+par -w -intstyle ise -ol high -mt off reg8_map.ncd reg8.ncd reg8.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml reg8.twx reg8.ncd -o reg8.twr reg8.pcf 

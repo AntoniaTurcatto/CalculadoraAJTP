@@ -5,7 +5,7 @@
      behavior or data corruption.  It is strongly advised that
      users do not edit the contents of this file. -->
 <messages>
-<msg type="warning" file="HDLCompiler" num="92" delta="new" >"/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg4.vhd" Line 17: <arg fmt="%s" index="1">enable</arg> should be on the sensitivity list of the process
+<msg type="warning" file="HDLCompiler" num="92" delta="old" >"/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg4.vhd" Line 17: <arg fmt="%s" index="1">enable</arg> should be on the sensitivity list of the process
 </msg>
 
 </messages>

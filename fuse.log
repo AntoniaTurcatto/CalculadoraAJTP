@@ -1,21 +1,24 @@
-Running: /home/antoniaturcatto/areaTrabalho/ise/14.7/ISE_DS/ISE/bin/lin64/unwrapped/fuse -intstyle ise -incremental -lib secureip -o /home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg4_tb_isim_beh.exe -prj /home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg4_tb_beh.prj work.reg4_tb 
+Running: /home/antoniaturcatto/areaTrabalho/ise/14.7/ISE_DS/ISE/bin/lin64/unwrapped/fuse -intstyle ise -incremental -lib secureip -o /home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg8_tb_isim_beh.exe -prj /home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg8_tb_beh.prj work.reg8_tb 
 ISim P.20131013 (signature 0xfbc00daa)
 Number of CPUs detected in this system: 12
 Turning on mult-threading, number of parallel sub-compilation jobs: 24 
 Determining compilation order of HDL files
 Parsing VHDL file "/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg4.vhd" into library work
-Parsing VHDL file "/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg4_tb.vhd" into library work
+Parsing VHDL file "/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg8.vhd" into library work
+Parsing VHDL file "/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg8_tb.vhd" into library work
 Starting static elaboration
 Completed static elaboration
 Fuse Memory Usage: 83072 KB
-Fuse CPU Usage: 720 ms
+Fuse CPU Usage: 730 ms
 Compiling package standard
 Compiling package std_logic_1164
 Compiling architecture behavioral of entity reg4 [reg4_default]
-Compiling architecture behavior of entity reg4_tb
+Compiling architecture behavioral of entity reg8 [reg8_default]
+Compiling architecture behavior of entity reg8_tb
 Time Resolution for simulation is 1ps.
-Compiled 5 VHDL Units
-Built simulation executable /home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg4_tb_isim_beh.exe
-Fuse Memory Usage: 1697304 KB
+Waiting for 1 sub-compilation(s) to finish...
+Compiled 7 VHDL Units
+Built simulation executable /home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg8_tb_isim_beh.exe
+Fuse Memory Usage: 1697344 KB
 Fuse CPU Usage: 740 ms
-GCC CPU Usage: 130 ms
+GCC CPU Usage: 180 ms

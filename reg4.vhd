@@ -3,7 +3,7 @@ use IEEE.STD_LOGIC_1164.ALL;
 
 entity reg4 is
 	PORT(
-		clk, reset, enable: std_logic;
+		clk, reset, enable: in std_logic;
 		entrada: in std_logic_vector(3 downto 0);
 		saida: out std_logic_vector(3 downto 0)
 	); 
