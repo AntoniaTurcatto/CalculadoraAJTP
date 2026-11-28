@@ -2,12 +2,12 @@ Command line:
    reg4_tb_isim_beh.exe
      -simmode  gui
      -simrunnum  0
-     -socket  58601
+     -socket  50225
 
-Tue Nov 24 21:41:12 2026
+Sat Nov 28 13:11:04 2026
 
 
- Elaboration Time: 0.03 sec
+ Elaboration Time: 0.01 sec
 
  Current Memory Usage: 183.869 Meg
 
@@ -17,13 +17,13 @@ Tue Nov 24 21:41:12 2026
  Total Blocks           : 3
  Total Primitive Blocks : 2
  Total Processes        : 5
- Total Traceable Variables  : 10
- Total Scalar Nets and Variables : 373
+ Total Traceable Variables  : 12
+ Total Scalar Nets and Variables : 375
 Total Line Count : 16
 
- Total Simulation Time: 0.06 sec
+ Total Simulation Time: 0.02 sec
 
  Current Memory Usage: 259.371 Meg
 
-Tue Nov 24 21:41:45 2026
+Sat Nov 28 13:14:23 2026
 

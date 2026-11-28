@@ -8,15 +8,14 @@ Parsing VHDL file "/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg4_
 Starting static elaboration
 Completed static elaboration
 Fuse Memory Usage: 83072 KB
-Fuse CPU Usage: 750 ms
+Fuse CPU Usage: 720 ms
 Compiling package standard
 Compiling package std_logic_1164
 Compiling architecture behavioral of entity reg4 [reg4_default]
 Compiling architecture behavior of entity reg4_tb
 Time Resolution for simulation is 1ps.
-Waiting for 1 sub-compilation(s) to finish...
 Compiled 5 VHDL Units
 Built simulation executable /home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg4_tb_isim_beh.exe
 Fuse Memory Usage: 1697304 KB
-Fuse CPU Usage: 760 ms
-GCC CPU Usage: 430 ms
+Fuse CPU Usage: 740 ms
+GCC CPU Usage: 130 ms

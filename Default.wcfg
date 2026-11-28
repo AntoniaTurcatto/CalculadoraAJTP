@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg4_tb_isim_beh.wdb" id="1" type="auto">
+         <top_modules>
+            <top_module name="reg4_tb" />
+            <top_module name="std_logic_1164" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <WVObjectSize size="6" />
+   <wvobject fp_name="/reg4_tb/clk" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#00ffff</obj_property>
+   </wvobject>
+   <wvobject fp_name="/reg4_tb/reset" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+      <obj_property name="CustomSignalColor">#ff0000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/reg4_tb/enable" type="logic" db_ref_id="1">
+      <obj_property name="ElementShortName">enable</obj_property>
+      <obj_property name="ObjectShortName">enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/reg4_tb/entrada" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">entrada[3:0]</obj_property>
+      <obj_property name="ObjectShortName">entrada[3:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/reg4_tb/saida" type="array" db_ref_id="1">
+      <obj_property name="ElementShortName">saida[3:0]</obj_property>
+      <obj_property name="ObjectShortName">saida[3:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="group10" type="group">
+      <obj_property name="label">contantes</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/reg4_tb/entrada_period" type="other" db_ref_id="1">
+         <obj_property name="ElementShortName">entrada_period</obj_property>
+         <obj_property name="ObjectShortName">entrada_period</obj_property>
+      </wvobject>
+      <wvobject fp_name="/reg4_tb/reset_period" type="other" db_ref_id="1">
+         <obj_property name="ElementShortName">reset_period</obj_property>
+         <obj_property name="ObjectShortName">reset_period</obj_property>
+      </wvobject>
+      <wvobject fp_name="/reg4_tb/enable_tto" type="other" db_ref_id="1">
+         <obj_property name="ElementShortName">enable_tto</obj_property>
+         <obj_property name="ObjectShortName">enable_tto</obj_property>
+      </wvobject>
+      <wvobject fp_name="/reg4_tb/clk_period" type="other" db_ref_id="1">
+         <obj_property name="ElementShortName">clk_period</obj_property>
+         <obj_property name="ObjectShortName">clk_period</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>

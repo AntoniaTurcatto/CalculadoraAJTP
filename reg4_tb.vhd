@@ -28,7 +28,9 @@ ARCHITECTURE behavior OF reg4_tb IS
 
    -- Clock period definitions
    constant clk_period 		: time := 10 ns;
-	constant entrada_period : time := 12 ns;
+	constant entrada_period	: time := 24 ns;
+	constant reset_period	: time := clk_period * 2 + 4 ns;
+	constant enable_tto		: time := reset_period + clk_period/4; -- tto = time to on
 BEGIN
    uut: reg4 PORT MAP (
           clk => clk,
@@ -48,19 +50,19 @@ BEGIN
    
 	reset_process :process
 	begin
-		reset <= '0';
-		wait for (clk_period * 5) + clk_period/4; 
 		reset <= '1';
-		wait for clk_period * 2;
+		wait for reset_period/2; 
+		reset <= '0';
+		wait for reset_period/2;
 	end process;
 	
-	enable <= '0', '1' after clk_period*7 + clk_period/4;
+	enable <= '0', '1' after enable_tto;
 	
 	entrada_process :process
 	begin
-		entrada <= x"0";
-		wait for entrada_period;
+		entrada <= x"A";
+		wait for entrada_period/2;
 		entrada <= x"4";
-		wait for entrada_period;
+		wait for entrada_period/2;
 	end process;
 END;
