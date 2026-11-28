@@ -58,9 +58,7 @@
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_PAD_EXCEL_REPORT" xil_pn:name="reg4_pad.csv" xil_pn:subbranch="Par"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_PAD_TXT_REPORT" xil_pn:name="reg4_pad.txt" xil_pn:subbranch="Par"/>
     <file xil_pn:fileType="FILE_HTML" xil_pn:name="reg4_summary.html"/>
-    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="reg4_tb_beh.prj"/>
     <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="reg4_tb_isim_beh.exe"/>
-    <file xil_pn:fileType="FILE_ISIM_MISC" xil_pn:name="reg4_tb_isim_beh.wdb"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="reg4_tb_stx_beh.prj"/>
     <file xil_pn:fileType="FILE_XRPT" xil_pn:name="reg4_xst.xrpt"/>
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGDBUILD_LOG" xil_pn:name="reg8.bld"/>
@@ -93,6 +91,9 @@
     <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_PAD_TXT_REPORT" xil_pn:name="reg8_pad.txt" xil_pn:subbranch="Par"/>
     <file xil_pn:fileType="FILE_XRPT" xil_pn:name="reg8_par.xrpt"/>
     <file xil_pn:fileType="FILE_FITTER_REPORT" xil_pn:name="reg8_summary.xml"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="reg8_tb_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="reg8_tb_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_ISIM_MISC" xil_pn:name="reg8_tb_isim_beh.wdb"/>
     <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="reg8_tb_stx_beh.prj"/>
     <file xil_pn:fileType="FILE_WEBTALK" xil_pn:name="reg8_usage.xml"/>
     <file xil_pn:fileType="FILE_XRPT" xil_pn:name="reg8_xst.xrpt"/>
@@ -109,63 +110,55 @@
     <transform xil_pn:end_ts="1795883353" xil_pn:in_ck="-323846469107853478" xil_pn:name="TRAN_copyAbstractToPostAbstractSimulation" xil_pn:start_ts="1795883353">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <outfile xil_pn:name="reg4.vhd"/>
-      <outfile xil_pn:name="reg4_tb.vhd"/>
-      <outfile xil_pn:name="reg8.vhd"/>
-      <outfile xil_pn:name="reg8_tb.vhd"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputAdded"/>
+      <status xil_pn:value="InputChanged"/>
+      <status xil_pn:value="InputRemoved"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
-    <transform xil_pn:end_ts="1795567269" xil_pn:name="TRAN_xawsToSimhdl" xil_pn:prop_ck="-2113427872584896643" xil_pn:start_ts="1795567269">
+    <transform xil_pn:end_ts="1795883355" xil_pn:name="TRAN_xawsToSimhdl" xil_pn:prop_ck="303620457843171841" xil_pn:start_ts="1795883355">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <status xil_pn:value="OutOfDateForProperties"/>
     </transform>
-    <transform xil_pn:end_ts="1795567269" xil_pn:name="TRAN_schematicsToHdlSim" xil_pn:prop_ck="7705577395797106907" xil_pn:start_ts="1795567269">
+    <transform xil_pn:end_ts="1795883355" xil_pn:name="TRAN_schematicsToHdlSim" xil_pn:prop_ck="-411256182221719201" xil_pn:start_ts="1795883355">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <status xil_pn:value="OutOfDateForProperties"/>
     </transform>
     <transform xil_pn:end_ts="1795883261" xil_pn:name="TRAN_regenerateCoresSim" xil_pn:prop_ck="-8028472815859622369" xil_pn:start_ts="1795883261">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
     </transform>
-    <transform xil_pn:end_ts="1795882261" xil_pn:in_ck="-6440372872359739271" xil_pn:name="TRAN_copyPostAbstractToPreSimulation" xil_pn:start_ts="1795882261">
+    <transform xil_pn:end_ts="1795883355" xil_pn:in_ck="-323846469107853478" xil_pn:name="TRAN_copyPostAbstractToPreSimulation" xil_pn:start_ts="1795883355">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
       <status xil_pn:value="OutOfDateForInputs"/>
       <status xil_pn:value="OutOfDateForPredecessor"/>
       <status xil_pn:value="OutOfDateForOutputs"/>
-      <status xil_pn:value="InputAdded"/>
-      <status xil_pn:value="InputChanged"/>
-      <status xil_pn:value="OutputChanged"/>
-      <outfile xil_pn:name="reg4.vhd"/>
-      <outfile xil_pn:name="reg4_tb.vhd"/>
+      <status xil_pn:value="InputRemoved"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
-    <transform xil_pn:end_ts="1795882262" xil_pn:in_ck="-6440372872359739271" xil_pn:name="TRAN_ISimulateBehavioralModelRunFuse" xil_pn:prop_ck="8051466289145816650" xil_pn:start_ts="1795882261">
+    <transform xil_pn:end_ts="1795883356" xil_pn:in_ck="-323846469107853478" xil_pn:name="TRAN_ISimulateBehavioralModelRunFuse" xil_pn:prop_ck="5082421678486672850" xil_pn:start_ts="1795883355">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="NotReadyToRun"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForProperties"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputRemoved"/>
+      <status xil_pn:value="OutputChanged"/>
+      <status xil_pn:value="OutputRemoved"/>
+    </transform>
+    <transform xil_pn:end_ts="1795883356" xil_pn:in_ck="-1602641444457748752" xil_pn:name="TRAN_ISimulateBehavioralModel" xil_pn:prop_ck="1795165792911837855" xil_pn:start_ts="1795883356">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
       <status xil_pn:value="OutOfDateForInputs"/>
       <status xil_pn:value="OutOfDateForProperties"/>
       <status xil_pn:value="OutOfDateForPredecessor"/>
       <status xil_pn:value="OutOfDateForOutputs"/>
-      <status xil_pn:value="InputChanged"/>
+      <status xil_pn:value="InputRemoved"/>
       <status xil_pn:value="OutputChanged"/>
-      <outfile xil_pn:name="fuse.log"/>
-      <outfile xil_pn:name="isim"/>
-      <outfile xil_pn:name="isim.log"/>
-      <outfile xil_pn:name="reg4_tb_beh.prj"/>
-      <outfile xil_pn:name="reg4_tb_isim_beh.exe"/>
-      <outfile xil_pn:name="xilinxsim.ini"/>
-    </transform>
-    <transform xil_pn:end_ts="1795882263" xil_pn:in_ck="-5274594380856454154" xil_pn:name="TRAN_ISimulateBehavioralModel" xil_pn:prop_ck="6735029257763042711" xil_pn:start_ts="1795882262">
-      <status xil_pn:value="SuccessfullyRun"/>
-      <status xil_pn:value="ReadyToRun"/>
-      <status xil_pn:value="OutOfDateForProperties"/>
-      <status xil_pn:value="OutOfDateForPredecessor"/>
-      <status xil_pn:value="OutOfDateForOutputs"/>
-      <status xil_pn:value="OutputChanged"/>
-      <outfile xil_pn:name="isim.cmd"/>
-      <outfile xil_pn:name="isim.log"/>
-      <outfile xil_pn:name="reg4_tb_isim_beh.wdb"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
     <transform xil_pn:end_ts="1795567119" xil_pn:name="TRAN_copyInitialToXSTAbstractSynthesis" xil_pn:start_ts="1795567119">
       <status xil_pn:value="SuccessfullyRun"/>
@@ -198,20 +191,13 @@
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="WarningsGenerated"/>
       <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
       <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputAdded"/>
+      <status xil_pn:value="InputChanged"/>
+      <status xil_pn:value="InputRemoved"/>
       <status xil_pn:value="OutputChanged"/>
-      <outfile xil_pn:name="_xmsgs/xst.xmsgs"/>
-      <outfile xil_pn:name="reg4.ngr"/>
-      <outfile xil_pn:name="reg8.lso"/>
-      <outfile xil_pn:name="reg8.ngc"/>
-      <outfile xil_pn:name="reg8.ngr"/>
-      <outfile xil_pn:name="reg8.prj"/>
-      <outfile xil_pn:name="reg8.stx"/>
-      <outfile xil_pn:name="reg8.syr"/>
-      <outfile xil_pn:name="reg8.xst"/>
-      <outfile xil_pn:name="reg8_xst.xrpt"/>
-      <outfile xil_pn:name="webtalk_pn.xml"/>
-      <outfile xil_pn:name="xst"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
     <transform xil_pn:end_ts="1795883190" xil_pn:name="TRAN_compileBCD2" xil_pn:prop_ck="3965734653491833134" xil_pn:start_ts="1795883190">
       <status xil_pn:value="SuccessfullyRun"/>
@@ -220,46 +206,39 @@
     <transform xil_pn:end_ts="1795883194" xil_pn:in_ck="-3521965408027566412" xil_pn:name="TRANEXT_ngdbuild_FPGA" xil_pn:prop_ck="-6562086970278117798" xil_pn:start_ts="1795883190">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <outfile xil_pn:name="_ngo"/>
-      <outfile xil_pn:name="_xmsgs/ngdbuild.xmsgs"/>
-      <outfile xil_pn:name="reg8.bld"/>
-      <outfile xil_pn:name="reg8.ngd"/>
-      <outfile xil_pn:name="reg8_ngdbuild.xrpt"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputRemoved"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
     <transform xil_pn:end_ts="1795883208" xil_pn:in_ck="-3521964001618948170" xil_pn:name="TRANEXT_map_virtex7" xil_pn:prop_ck="2100985583056581773" xil_pn:start_ts="1795883194">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="WarningsGenerated"/>
       <status xil_pn:value="ReadyToRun"/>
-      <outfile xil_pn:name="_xmsgs/map.xmsgs"/>
-      <outfile xil_pn:name="reg8.pcf"/>
-      <outfile xil_pn:name="reg8_map.map"/>
-      <outfile xil_pn:name="reg8_map.mrp"/>
-      <outfile xil_pn:name="reg8_map.ncd"/>
-      <outfile xil_pn:name="reg8_map.ngm"/>
-      <outfile xil_pn:name="reg8_map.xrpt"/>
-      <outfile xil_pn:name="reg8_summary.xml"/>
-      <outfile xil_pn:name="reg8_usage.xml"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputRemoved"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
     <transform xil_pn:end_ts="1795883224" xil_pn:in_ck="-5206432351727039768" xil_pn:name="TRANEXT_par_virtex5" xil_pn:prop_ck="-2283627392121029586" xil_pn:start_ts="1795883208">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <outfile xil_pn:name="_xmsgs/par.xmsgs"/>
-      <outfile xil_pn:name="reg8.ncd"/>
-      <outfile xil_pn:name="reg8.pad"/>
-      <outfile xil_pn:name="reg8.par"/>
-      <outfile xil_pn:name="reg8.ptwx"/>
-      <outfile xil_pn:name="reg8.unroutes"/>
-      <outfile xil_pn:name="reg8.xpi"/>
-      <outfile xil_pn:name="reg8_pad.csv"/>
-      <outfile xil_pn:name="reg8_pad.txt"/>
-      <outfile xil_pn:name="reg8_par.xrpt"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputRemoved"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
     <transform xil_pn:end_ts="1795883224" xil_pn:in_ck="-3522149647556556114" xil_pn:name="TRAN_postRouteTrce" xil_pn:prop_ck="445577401284416185" xil_pn:start_ts="1795883218">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <outfile xil_pn:name="_xmsgs/trce.xmsgs"/>
-      <outfile xil_pn:name="reg8.twr"/>
-      <outfile xil_pn:name="reg8.twx"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputRemoved"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
   </transforms>
 
