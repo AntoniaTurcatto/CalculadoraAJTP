@@ -1,0 +1,6 @@
+*.bmm
+*.ngc
+*.bit
+xst/
+_xmsgs/
+isim/
