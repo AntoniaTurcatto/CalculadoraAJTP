@@ -1,1 +1,1 @@
--intstyle "ise" -incremental -lib "secureip" -o "/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg8_tb_isim_beh.exe" -prj "/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/reg8_tb_beh.prj" "work.reg8_tb" 
+-intstyle "ise" -incremental -lib "secureip" -o "/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/tb_memoria_isim_beh.exe" -prj "/home/antoniaturcatto/areaTrabalho/vhdl/CalculadoraAJTP/tb_memoria_beh.prj" "work.tb_memoria" 

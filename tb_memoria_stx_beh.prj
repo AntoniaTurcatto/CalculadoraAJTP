@@ -1,0 +1,4 @@
+vhdl isim_temp "reg4.vhd"
+vhdl isim_temp "reg8.vhd"
+vhdl isim_temp "memoria.vhd"
+vhdl isim_temp "tb_memoria.vhd"

@@ -35,12 +35,19 @@ entity memoria is
 end memoria;
 
 architecture estrutural of memoria is
-    constant N_POS : positive := 2**ADDR_W;
+	 -- número de posicoes disponiveis no endereco
+    constant N_POS : positive := 2**ADDR_W; 
+	 
+	 -- definicao de array de saidas [0,N_POS] de tipo vetor[DATA_W]
+    type palavras_t is array (0 to N_POS-1) of std_logic_vector(DATA_W-1 downto 0); -- 
 
-    type palavras_t is array (0 to N_POS-1) of std_logic_vector(DATA_W-1 downto 0);
-
+	 -- todas as saidas dos 16 registradores
     signal palavras : palavras_t;
+	 
+	 -- vetor de enable, um para cada reg8
     signal en       : std_logic_vector(N_POS-1 downto 0);
+	 
+	 -- dados para registrador de saida
     signal rd_mux   : std_logic_vector(DATA_W-1 downto 0);
 begin
     assert DATA_W = 8

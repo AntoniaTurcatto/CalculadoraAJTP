@@ -1,0 +1,4 @@
+vhdl work "reg4.vhd"
+vhdl work "reg8.vhd"
+vhdl work "memoria.vhd"
+vhdl work "tb_memoria.vhd"
