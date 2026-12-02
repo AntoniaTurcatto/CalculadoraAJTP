@@ -103,6 +103,9 @@
     <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="reg8_tb_stx_beh.prj"/>
     <file xil_pn:fileType="FILE_WEBTALK" xil_pn:name="reg8_usage.xml"/>
     <file xil_pn:fileType="FILE_XRPT" xil_pn:name="reg8_xst.xrpt"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="reg_dado.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="reg_dado.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="reg_dado.xst"/>
     <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="tb_memoria_beh.prj"/>
     <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="tb_memoria_isim_beh.exe"/>
     <file xil_pn:fileType="FILE_ISIM_MISC" xil_pn:name="tb_memoria_isim_beh.wdb"/>
@@ -121,17 +124,12 @@
     <transform xil_pn:end_ts="1796168430" xil_pn:in_ck="8311680983826284723" xil_pn:name="TRAN_copyAbstractToPostAbstractSimulation" xil_pn:start_ts="1796168430">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <outfile xil_pn:name="adder4.vhd"/>
-      <outfile xil_pn:name="comparador4.vhd"/>
-      <outfile xil_pn:name="full_adder.vhd"/>
-      <outfile xil_pn:name="full_subtractor.vhd"/>
-      <outfile xil_pn:name="half_subtractor.vhd"/>
-      <outfile xil_pn:name="memoria.vhd"/>
-      <outfile xil_pn:name="reg4.vhd"/>
-      <outfile xil_pn:name="reg4_tb.vhd"/>
-      <outfile xil_pn:name="reg8.vhd"/>
-      <outfile xil_pn:name="reg8_tb.vhd"/>
-      <outfile xil_pn:name="tb_memoria.vhd"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputAdded"/>
+      <status xil_pn:value="InputChanged"/>
+      <status xil_pn:value="InputRemoved"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
     <transform xil_pn:end_ts="1796168443" xil_pn:name="TRAN_xawsToSimhdl" xil_pn:prop_ck="3343311766761108814" xil_pn:start_ts="1796168443">
       <status xil_pn:value="SuccessfullyRun"/>
@@ -148,36 +146,31 @@
     <transform xil_pn:end_ts="1796168443" xil_pn:in_ck="8311680983826284723" xil_pn:name="TRAN_copyPostAbstractToPreSimulation" xil_pn:start_ts="1796168443">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <outfile xil_pn:name="adder4.vhd"/>
-      <outfile xil_pn:name="comparador4.vhd"/>
-      <outfile xil_pn:name="full_adder.vhd"/>
-      <outfile xil_pn:name="full_subtractor.vhd"/>
-      <outfile xil_pn:name="half_subtractor.vhd"/>
-      <outfile xil_pn:name="memoria.vhd"/>
-      <outfile xil_pn:name="reg4.vhd"/>
-      <outfile xil_pn:name="reg4_tb.vhd"/>
-      <outfile xil_pn:name="reg8.vhd"/>
-      <outfile xil_pn:name="reg8_tb.vhd"/>
-      <outfile xil_pn:name="tb_memoria.vhd"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputRemoved"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
     <transform xil_pn:end_ts="1796168447" xil_pn:in_ck="8311680983826284723" xil_pn:name="TRAN_ISimulateBehavioralModelRunFuse" xil_pn:prop_ck="3132145441882525459" xil_pn:start_ts="1796168443">
       <status xil_pn:value="SuccessfullyRun"/>
-      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="NotReadyToRun"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
       <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputRemoved"/>
       <status xil_pn:value="OutputChanged"/>
-      <outfile xil_pn:name="fuse.log"/>
-      <outfile xil_pn:name="isim"/>
-      <outfile xil_pn:name="isim.log"/>
-      <outfile xil_pn:name="tb_memoria_beh.prj"/>
-      <outfile xil_pn:name="tb_memoria_isim_beh.exe"/>
-      <outfile xil_pn:name="xilinxsim.ini"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
     <transform xil_pn:end_ts="1796168447" xil_pn:in_ck="-3614456392395227714" xil_pn:name="TRAN_ISimulateBehavioralModel" xil_pn:prop_ck="-5879780826322982304" xil_pn:start_ts="1796168447">
       <status xil_pn:value="SuccessfullyRun"/>
       <status xil_pn:value="ReadyToRun"/>
-      <outfile xil_pn:name="isim.cmd"/>
-      <outfile xil_pn:name="isim.log"/>
-      <outfile xil_pn:name="tb_memoria_isim_beh.wdb"/>
+      <status xil_pn:value="OutOfDateForInputs"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="InputRemoved"/>
+      <status xil_pn:value="OutputChanged"/>
+      <status xil_pn:value="OutputRemoved"/>
     </transform>
     <transform xil_pn:end_ts="1795567119" xil_pn:name="TRAN_copyInitialToXSTAbstractSynthesis" xil_pn:start_ts="1795567119">
       <status xil_pn:value="SuccessfullyRun"/>
