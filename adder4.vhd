@@ -4,6 +4,7 @@ use IEEE.STD_LOGIC_1164.ALL;
 entity adder4 is
 	PORT(
 		a, b : in  std_logic_vector(3 downto 0);
+		cin  : in  std_logic;
 		r    : out std_logic_vector(3 downto 0);
 		cout : out std_logic
 	);
@@ -22,7 +23,7 @@ begin
 	adder0: full_adder PORT MAP(
 		a    => a(0),
 		b    => b(0),
-		cin  => '0',
+		cin  => cin,
 		cout => cout_adder0,
 		r    => r(0)
 	);

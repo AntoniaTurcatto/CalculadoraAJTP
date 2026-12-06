@@ -1,75 +1,69 @@
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
-use IEEE.NUMERIC_STD.ALL;
 
 entity mss_bo is
 	PORT(
 		clk, reset : in std_logic;
-		A, B       : in std_logic_vector(3 downto 0);
+		A, B       : in std_logic_vector(7 downto 0);
 		LAR, LBR   : in std_logic;
 		MB         : in std_logic;
 		LACC       : in std_logic;
 		ResetAcc   : in std_logic;
 		CAR        : out std_logic;
 		CBR        : out std_logic;
-		R          : out std_logic_vector(3 downto 0);
-		inputMaxExceeded : out std_logic
+		R          : out std_logic_vector(7 downto 0)
 	);
 end mss_bo;
 
 architecture Behavioral of mss_bo is
-	COMPONENT reg4 is
+	COMPONENT reg8 is
 		PORT(
 			clk, reset, enable : in std_logic;
-			entrada            : in std_logic_vector(3 downto 0);
-			saida              : out std_logic_vector(3 downto 0)
+			entrada            : in std_logic_vector(7 downto 0);
+			saida              : out std_logic_vector(7 downto 0)
 		);
 	END COMPONENT;
 
-	COMPONENT adder4 is
+	COMPONENT adder8 is
 		PORT(
-			a, b : in  std_logic_vector(3 downto 0);
-			r    : out std_logic_vector(3 downto 0);
+			a, b : in  std_logic_vector(7 downto 0);
+			cin  : in  std_logic;
+			r    : out std_logic_vector(7 downto 0);
 			cout : out std_logic
 		);
 	END COMPONENT;
 	
-	COMPONENT comparador4 is
+	COMPONENT comp8 is
 		PORT(
-			a, b 	: in std_logic_vector(3 downto 0);
-			equal	: out std_logic
+			a, b : in std_logic_vector(7 downto 0);
+			eq   : out std_logic
 		);
 	END COMPONENT;
 	
-	COMPONENT sub4 is
+	COMPONENT sub8 is
 		port(
-			a, b	: in std_logic_vector(3 downto 0);
-			R		: out std_logic_vector(3 downto 0);
-			borrow	: out std_logic
+			a, b   : in std_logic_vector(7 downto 0);
+			bin    : in std_logic;
+			R      : out std_logic_vector(7 downto 0);
+			borrow : out std_logic
 		);
 	END COMPONENT;
 	
-	signal somadorOut, subOut, accOut	: std_logic_vector(3 downto 0);
-	signal coutSomador						: std_logic;
+	signal somadorOut, subOut, accOut	: std_logic_vector(7 downto 0);
 	signal resetAccInternal					: std_logic;
-	signal ar, br, muxB						: std_logic_vector(3 downto 0);
-	signal overflowReg 						: std_logic;
-	signal inputA, inputB					: std_logic_vector(3 downto 0);
+	signal ar, br, muxB						: std_logic_vector(7 downto 0);
 begin
-	inputA <= B when unsigned(A) < unsigned(B) else A;
-	inputB <= A when unsigned(A) < unsigned(B) else B;
-
-	regAR : reg4 PORT MAP(
+	regAR : reg8 PORT MAP(
 		clk 		=> clk, 
 		reset 	=> reset, 
 		enable 	=> LAR,
-		entrada 	=> inputA, 
+		entrada 	=> A, 
 		saida 	=> ar
 	);
 
-	muxB <= inputB when MB = '0' else subOut;
+	muxB <= B when MB = '0' else subOut;
 
-	regBR : reg4 PORT MAP(
+	regBR : reg8 PORT MAP(
 		clk 		=> clk, 
 		reset 	=> reset, 
 		enable 	=> LBR,
@@ -77,14 +71,14 @@ begin
 		saida 	=> br
 	);
 
-	compCAR : comparador4 PORT MAP(
-		a 	=> ar,
-		b 	=> "0000",
-		equal	=> CAR
+	compCAR : comp8 PORT MAP(
+		a  => ar,
+		b  => "00000000",
+		eq => CAR
 	);
 	
 	resetAccInternal <= reset or ResetAcc;
-	acc : reg4 PORT MAP(
+	acc : reg8 PORT MAP(
 		clk 		=> clk, 
 		reset 	=> resetAccInternal, 
 		enable 	=> LACC,
@@ -92,37 +86,27 @@ begin
 		saida 	=> accOut
 	);
 	
-	somador : adder4 PORT MAP(
+	somador : adder8 PORT MAP(
 		a    => ar, 
 		b    => accOut,
+		cin  => '0',
 		r    => somadorOut,
-		cout => coutSomador
+		cout => open
 	);
 	
-	subB	: sub4 PORT MAP(
-		a => br, 
-		b => "0001",
-		R => subOut,		
+	subB	: sub8 PORT MAP(
+		a      => br, 
+		b      => "00000001",
+		bin    => '0',
+		R      => subOut,		
 		borrow => open
 	);
 	
-	compCBR : comparador4 PORT MAP(
-		a     => br,
-		b     => "0000",
-		equal => CBR
+	compCBR : comp8 PORT MAP(
+		a  => br,
+		b  => "00000000",
+		eq => CBR
 	);
-		
-	process(clk, reset, ResetAcc)
-	begin
-		if reset = '1' or ResetAcc = '1' then
-			overflowReg <= '0';
-		elsif rising_edge(clk) then
-			if LACC = '1' then
-				overflowReg <= overflowReg or coutSomador;
-			end if;
-		end if;
-	end process;
-	inputMaxExceeded <= overflowReg;
 	
 	R <= accOut;
 end Behavioral;

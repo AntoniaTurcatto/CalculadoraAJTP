@@ -28,6 +28,9 @@
     <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/par.xmsgs"/>
     <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/trce.xmsgs"/>
     <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/xst.xmsgs"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="contador_end.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="contador_end.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="contador_end.xst"/>
     <file xil_pn:fileType="FILE_LOG" xil_pn:name="fuse.log"/>
     <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="half_subtractor.prj"/>
     <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="half_subtractor.stx"/>
