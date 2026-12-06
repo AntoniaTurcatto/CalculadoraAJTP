@@ -1,0 +1,3 @@
+vhdl work "half_subtractor.vhd"
+vhdl work "full_subtractor.vhd"
+vhdl work "sub4.vhd"

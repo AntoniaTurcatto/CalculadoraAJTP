@@ -10,10 +10,6 @@ end comparador4;
 
 architecture Behavioral of comparador4 is
 begin
-	equal <= 
-		(a(3) = b(3)) and
-		(a(2) = b(2)) and
-		(a(1) = b(1)) and
-		(a(0) = b(0));
+	equal <= '1' when a = b else '0';
 end Behavioral;
 

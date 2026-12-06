@@ -1,0 +1,8 @@
+vhdl work "half_subtractor.vhd"
+vhdl work "full_subtractor.vhd"
+vhdl work "full_adder.vhd"
+vhdl work "sub4.vhd"
+vhdl work "reg4.vhd"
+vhdl work "comparador4.vhd"
+vhdl work "adder4.vhd"
+vhdl work "mss_bo.vhd"
